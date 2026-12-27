@@ -44,7 +44,7 @@
 <body>
 <header>
     <h1>JAMES ERNEST TARIMAN WOLFE</h1>
-    <p class="tagline">Software Developer &bull; Full-Stack TypeScript &amp; Python</p>
+    <p class="tagline">Software Developer &bull; Web Scraping, Python &amp; Full-Stack TypeScript</p>
     <p class="contact">
         Lapu-Lapu City, Cebu | <a href="mailto:jameswolfe059@gmail.com">jameswolfe059@gmail.com</a> |
         <a href="https://www.linkedin.com/in/jameswolfe">linkedin.com/in/jameswolfe</a> |
@@ -55,20 +55,20 @@
 
 <h2>Summary</h2>
 <p>
-    Software developer who turns slow, manual processes into fast, tested web applications. Shipped
-    full-stack features for a U.S.-based team, from PostgreSQL schema to NestJS API to Next.js dashboard, across four
-    production repositories on a code-reviewed, CI-gated workflow. I find where time and accuracy are being lost, fix
-    the cause rather than the symptom, then add the tests and monitoring that keep it fixed.
+    Software developer with experience in web scraping, data pipelines, and full-stack development. Built Python pipelines that
+    turned county and auction records into validated leads, and shipped the PostgreSQL schema, NestJS APIs, and Next.js dashboards
+    that monitored them, across four production repositories. I find where time and accuracy are being lost, fix the cause rather
+    than the symptom, then add the tests and monitoring that keep it fixed.
 </p>
 
 <h2>Technical Skills</h2>
 <div class="skills">
+    <p><b>Automation &amp; Data:</b> Web scraping (Playwright, Selenium, Crawl4AI, BeautifulSoup), data validation, pytest, PDF/OCR extraction</p>
     <p><b>Frontend:</b> Next.js, React, TypeScript, JavaScript, Tailwind CSS, HTML/CSS, Recharts, TanStack Table, responsive &amp; accessible UI</p>
     <p><b>Backend &amp; APIs:</b> NestJS, Node.js, RESTful API design, Spring Boot, Supabase, API-key auth, caching, webhooks</p>
     <p><b>Databases:</b> PostgreSQL / Supabase (schema design, migrations, RPCs, row-level security, indexing), MySQL</p>
     <p><b>Languages:</b> TypeScript, Python, JavaScript, SQL, Java, Kotlin</p>
-    <p><b>Automation &amp; Data:</b> Python pipelines, data validation, pytest, Playwright, PDF/OCR extraction</p>
-    <p><b>Cloud &amp; Tools:</b> AWS (Cloud Architecting &amp; Foundations), Docker, Git / GitHub (Git-flow, PR review), CI/CD (GitHub Actions), Ruff / ESLint / Prettier, Linux</p>
+    <p><b>Cloud &amp; Tools:</b> AWS (Cloud Architecting &amp; Foundations), DigitalOcean, Docker, Git / GitHub (Git-flow, PR review), CI/CD (GitHub Actions), Ruff / ESLint / Prettier, Linux</p>
 </div>
 
 <h2>Work Experience</h2>
@@ -77,13 +77,13 @@
     <span class="when">2026</span>
 </div>
 <ul>
-    <li><b>Gave the team one live view of 30+ data sources across 10 states</b> by building the monitoring system end to end: a run-tracking PostgreSQL schema on Supabase (row-level security, indexed reads), NestJS intake and aggregation APIs, a Python reporting client, and a Next.js dashboard.</li>
-    <li><b>Put decisions on live numbers:</b> shipped the Trends and Breakdowns analytics modules in Next.js, React, and Recharts, covering run volume, coverage by state, failure reasons, and duplicate rates, all wired to production data.</li>
-    <li><b>Made the APIs faster and safer:</b> hardened NestJS/TypeScript endpoints with bounded query parameters and TTL caching to protect the database, API-key guards on intake, and correct state-code mapping for all 50 states.</li>
-    <li><b>Turned raw records into prioritized sales leads:</b> built the Python enrichment layer (record fetchers, a runnable SQL lead definition, net-to-owner scoring from lien priority) so the team works the highest-value leads first.</li>
-    <li><b>Replaced per-county code with one reusable module</b> keyed on the records platform, serving every county on it; each match is checked against the address on file and labeled confirmed, unverified, or mismatched, covered by 100+ unit tests.</li>
-    <li><b>Drove a data-sourcing decision:</b> benchmarked five property-data vendors and wrote the recommendation the team adopted.</li>
-    <li><b>Raised code quality across the team:</b> standardized data payloads across every pipeline with codebase-wide pytest guards; added retries and webhook-delivery tracking to integrations; containerized workers with Docker; reviewed teammates' PRs and kept CI lint gates green (Ruff, ESLint, Prettier).</li>
+    <li><b>Built surplus-fund scrapers end to end</b> in Python for counties in Missouri and New York, from source report to validated, lien-aware leads with source evidence attached; connected six more counties to the lead API using Crawl4AI.</li>
+    <li><b>Co-built the auction.com lead pipeline:</b> primary developer of the Playwright listing tracker, plus the shared cloud storage (DigitalOcean Spaces) and scheduled jobs that feed sale verification and surplus lead creation.</li>
+    <li><b>Stopped silent lead loss:</b> traced dropped leads to placeholder parcel numbers colliding with a database uniqueness rule, standardized missing values across the county pipelines, and added codebase-wide pytest guards against a repeat.</li>
+    <li><b>Gave the team one live view of 30+ data sources across 10 states</b> by building run monitoring end to end: a PostgreSQL schema on Supabase (row-level security, indexed reads), NestJS intake and aggregation APIs, and a Python reporting client.</li>
+    <li><b>Put decisions on live numbers:</b> shipped the Trends and Breakdowns dashboards in Next.js and Recharts (run volume, state coverage, failure reasons, duplicate rates), backed by bounded queries, TTL caching, and API-key guards.</li>
+    <li><b>Enriched incomplete leads:</b> built a reusable Python module that recovers city and ZIP from county assessor records, verified on two counties; each match is labeled confirmed, unverified, or mismatched, covered by 100+ unit tests.</li>
+    <li><b>Supported team decisions and quality:</b> compared five property-data vendors in a written recommendation to the team lead, reviewed teammates' PRs, and kept CI lint gates green (Ruff, ESLint, Prettier).</li>
 </ul>
 
 <div class="row">
