@@ -1,6 +1,6 @@
 # MyPortfolio
 
-Personal portfolio site for **James Wolfe**, software developer (full-stack TypeScript & Python) based in Lapu-Lapu City, Cebu.
+Personal portfolio site for **James Wolfe**, software developer (web scraping, Python & full-stack TypeScript) based in Lapu-Lapu City, Cebu.
 
 **Live:** https://james-wolfe-04.github.io/portfolio/
 
